@@ -49,7 +49,7 @@ class _RegisterPageState extends State<RegisterPage> {
       
       // IMPORTANTE: Marcar que ya hay un usuario registrado
       await UserService.setUserRegistered();
-      print("✅ Usuario registrado, flag guardado");
+      print("Usuario registrado, flag guardado");
       
       if (mounted) {
         // Después de registrarse, ir a LoginPage
@@ -88,7 +88,7 @@ class _RegisterPageState extends State<RegisterPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF820AD1),
+        backgroundColor: const Color(0xFF00BFA5),
         foregroundColor: Colors.white,
         title: const Text('Crear cuenta'),
         centerTitle: true,
@@ -97,7 +97,7 @@ class _RegisterPageState extends State<RegisterPage> {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF820AD1), Color(0xFF4A0080)],
+            colors: [Color(0xFF00BFA5), Color(0xFF00BFA5)],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -133,7 +133,7 @@ class _RegisterPageState extends State<RegisterPage> {
                         style: TextStyle(
                           fontSize: 22,
                           fontWeight: FontWeight.bold,
-                          color: Color(0xFF820AD1),
+                          color: Color(0xFF00BFA5),
                         ),
                       ),
                       const SizedBox(height: 8),
@@ -151,7 +151,7 @@ class _RegisterPageState extends State<RegisterPage> {
                           labelText: 'Correo electrónico',
                           prefixIcon: const Icon(
                             Icons.email_outlined,
-                            color: Color(0xFF820AD1),
+                            color: Color(0xFF00BFA5),
                           ),
                           border: OutlineInputBorder(
                             borderRadius: BorderRadius.circular(12),
@@ -163,7 +163,7 @@ class _RegisterPageState extends State<RegisterPage> {
                           focusedBorder: OutlineInputBorder(
                             borderRadius: BorderRadius.circular(12),
                             borderSide: const BorderSide(
-                              color: Color(0xFF820AD1),
+                              color: Color(0xFF00BFA5),
                               width: 2,
                             ),
                           ),
@@ -179,14 +179,14 @@ class _RegisterPageState extends State<RegisterPage> {
                           labelText: 'Contraseña',
                           prefixIcon: const Icon(
                             Icons.lock_outline,
-                            color: Color(0xFF820AD1),
+                            color: Color(0xFF00BFA5),
                           ),
                           suffixIcon: IconButton(
                             icon: Icon(
                               _obscurePass
                                   ? Icons.visibility_off
                                   : Icons.visibility,
-                              color: const Color(0xFF820AD1),
+                              color: const Color(0xFF00BFA5),
                             ),
                             onPressed: () => setState(
                               () => _obscurePass = !_obscurePass,
@@ -202,7 +202,7 @@ class _RegisterPageState extends State<RegisterPage> {
                           focusedBorder: OutlineInputBorder(
                             borderRadius: BorderRadius.circular(12),
                             borderSide: const BorderSide(
-                              color: Color(0xFF820AD1),
+                              color: Color(0xFF00BFA5),
                               width: 2,
                             ),
                           ),
@@ -218,14 +218,14 @@ class _RegisterPageState extends State<RegisterPage> {
                           labelText: 'Confirmar contraseña',
                           prefixIcon: const Icon(
                             Icons.lock_outline,
-                            color: Color(0xFF820AD1),
+                            color: Color(0xFF00BFA5),
                           ),
                           suffixIcon: IconButton(
                             icon: Icon(
                               _obscureConfirm
                                   ? Icons.visibility_off
                                   : Icons.visibility,
-                              color: const Color(0xFF820AD1),
+                              color: const Color(0xFF00BFA5),
                             ),
                             onPressed: () => setState(
                               () => _obscureConfirm = !_obscureConfirm,
@@ -241,7 +241,7 @@ class _RegisterPageState extends State<RegisterPage> {
                           focusedBorder: OutlineInputBorder(
                             borderRadius: BorderRadius.circular(12),
                             borderSide: const BorderSide(
-                              color: Color(0xFF820AD1),
+                              color: Color(0xFF00BFA5),
                               width: 2,
                             ),
                           ),
@@ -256,7 +256,7 @@ class _RegisterPageState extends State<RegisterPage> {
                         child: ElevatedButton(
                           onPressed: _isLoading ? null : _register,
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: const Color(0xFF820AD1),
+                            backgroundColor: const Color(0xFF00BFA5),
                             foregroundColor: Colors.white,
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(12),

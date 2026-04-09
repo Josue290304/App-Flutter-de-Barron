@@ -26,13 +26,13 @@ class _HomePageState extends State<HomePage> {
       final isAvailable = await _localAuth.canCheckBiometrics;
       final isDeviceSupported = await _localAuth.isDeviceSupported();
       
-      print("🔵 Biometría disponible: $isAvailable");
-      print("🔵 Dispositivo soporta: $isDeviceSupported");
+      print("Biometría disponible: $isAvailable");
+      print("Dispositivo soporta: $isDeviceSupported");
       
       if (isAvailable || isDeviceSupported) {
         // Obtener biometrías disponibles
         final availableBiometrics = await _localAuth.getAvailableBiometrics();
-        print("🔵 Biometrías disponibles: $availableBiometrics");
+        print("Biometrías disponibles: $availableBiometrics");
         
         // Autenticar - versión simplificada SIN options
         final authenticated = await _localAuth.authenticate(
@@ -60,7 +60,7 @@ class _HomePageState extends State<HomePage> {
         }
       }
     } catch (e) {
-      print("🔵 Error en autenticación: $e");
+      print("Error en autenticación: $e");
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
@@ -91,7 +91,7 @@ class _HomePageState extends State<HomePage> {
           ),
           title: const Text(
             'Verificación de seguridad',
-            style: TextStyle(color: Color(0xFF820AD1)),
+            style: TextStyle(color: Color(0xFF00BFA5)),
           ),
           content: Column(
             mainAxisSize: MainAxisSize.min,
@@ -109,7 +109,7 @@ class _HomePageState extends State<HomePage> {
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
-                    borderSide: const BorderSide(color: Color(0xFF820AD1), width: 2),
+                    borderSide: const BorderSide(color: Color(0xFF00BFA5), width: 2),
                   ),
                 ),
               ),
@@ -117,7 +117,7 @@ class _HomePageState extends State<HomePage> {
                 const SizedBox(height: 16),
                 const Center(
                   child: CircularProgressIndicator(
-                    color: Color(0xFF820AD1),
+                    color: Color(0xFF00BFA5),
                   ),
                 ),
               ],
@@ -153,7 +153,7 @@ class _HomePageState extends State<HomePage> {
                       }
                     },
               style: TextButton.styleFrom(
-                foregroundColor: const Color(0xFF820AD1),
+                foregroundColor: const Color(0xFF00BFA5),
               ),
               child: const Text('Verificar'),
             ),
@@ -212,7 +212,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF820AD1),
+        backgroundColor: const Color(0xFF00BFA5),
         foregroundColor: Colors.white,
         title: const Text(
           'SecureAccounts',
@@ -272,7 +272,7 @@ class _HomePageState extends State<HomePage> {
                   subtitle: 'Visualiza tus contraseñas guardadas',
                   description: 'Accede con huella, patrón o PIN',
                   color: const Color(0xFFF3E5FF),
-                  iconColor: const Color(0xFF820AD1),
+                  iconColor: const Color(0xFF00BFA5),
                   onTap: _verCuentas,
                 ),
                 const SizedBox(height: 16),
@@ -283,7 +283,7 @@ class _HomePageState extends State<HomePage> {
                   subtitle: 'Editar, eliminar o agregar',
                   description: 'Verifica tu identidad para agregar',
                   color: const Color(0xFFEDE7F6),
-                  iconColor: const Color(0xFF5E35B1),
+                  iconColor: const Color(0xFF00BFA5),
                   onTap: _gestionarCuentas,
                 ),
               ],
