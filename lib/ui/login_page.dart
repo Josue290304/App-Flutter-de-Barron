@@ -73,7 +73,7 @@ class _LoginPageState extends State<LoginPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF820AD1),
+        backgroundColor: const Color(0xFF00BFA5),
         foregroundColor: Colors.white,
         title: const Text('Iniciar sesión'),
         centerTitle: true,
@@ -91,7 +91,7 @@ class _LoginPageState extends State<LoginPage> {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF820AD1), Color(0xFF4A0080)],
+            colors: [Color(0xFF00BFA5), Color(0xFF00BFA5)],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -150,7 +150,7 @@ class _LoginPageState extends State<LoginPage> {
                               hintText: 'ejemplo@correo.com',
                               prefixIcon: const Icon(
                                 Icons.email_outlined,
-                                color: Color(0xFF820AD1),
+                                color: Color(0xFF00BFA5),
                               ),
                               border: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
@@ -164,7 +164,7 @@ class _LoginPageState extends State<LoginPage> {
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 borderSide: const BorderSide(
-                                  color: Color(0xFF820AD1),
+                                  color: Color(0xFF00BFA5),
                                   width: 2,
                                 ),
                               ),
@@ -180,14 +180,14 @@ class _LoginPageState extends State<LoginPage> {
                               hintText: '••••••••',
                               prefixIcon: const Icon(
                                 Icons.lock_outline,
-                                color: Color(0xFF820AD1),
+                                color: Color(0xFF00BFA5),
                               ),
                               suffixIcon: IconButton(
                                 icon: Icon(
                                   _obscurePass
                                       ? Icons.visibility_off
                                       : Icons.visibility,
-                                  color: const Color(0xFF820AD1),
+                                  color: const Color(0xFF00BFA5),
                                 ),
                                 onPressed: () => setState(
                                   () => _obscurePass = !_obscurePass,
@@ -205,7 +205,7 @@ class _LoginPageState extends State<LoginPage> {
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 borderSide: const BorderSide(
-                                  color: Color(0xFF820AD1),
+                                  color: Color(0xFF00BFA5),
                                   width: 2,
                                 ),
                               ),
@@ -219,7 +219,7 @@ class _LoginPageState extends State<LoginPage> {
                             child: ElevatedButton(
                               onPressed: _isLoading ? null : _login,
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: const Color(0xFF820AD1),
+                                backgroundColor: const Color(0xFF00BFA5),
                                 foregroundColor: Colors.white,
                                 shape: RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(12),

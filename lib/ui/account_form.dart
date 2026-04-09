@@ -116,7 +116,7 @@ class _AccountFormState extends State<AccountForm> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF820AD1),
+        backgroundColor: const Color(0xFF00BFA5),
         foregroundColor: Colors.white,
         title: Text(
           _isEditing ? 'Editar cuenta' : 'Nueva cuenta',
@@ -138,7 +138,7 @@ class _AccountFormState extends State<AccountForm> {
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xFF820AD1),
+                  color: Color(0xFF00BFA5),
                 ),
               ),
               const SizedBox(height: 8),
@@ -222,8 +222,8 @@ class _AccountFormState extends State<AccountForm> {
                     child: OutlinedButton(
                       onPressed: () => Navigator.pop(context),
                       style: OutlinedButton.styleFrom(
-                        foregroundColor: const Color(0xFF820AD1),
-                        side: const BorderSide(color: Color(0xFF820AD1)),
+                        foregroundColor: const Color(0xFF00BFA5),
+                        side: const BorderSide(color: Color(0xFF00BFA5)),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(12),
                         ),
@@ -237,7 +237,7 @@ class _AccountFormState extends State<AccountForm> {
                     child: ElevatedButton(
                       onPressed: _isLoading ? null : _save,
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: const Color(0xFF820AD1),
+                        backgroundColor: const Color(0xFF00BFA5),
                         foregroundColor: Colors.white,
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(12),
@@ -278,7 +278,7 @@ class _AccountFormState extends State<AccountForm> {
         style: const TextStyle(
           fontSize: 14,
           fontWeight: FontWeight.bold,
-          color: Color(0xFF820AD1),
+          color: Color(0xFF00BFA5),
         ),
       ),
     );
@@ -297,7 +297,7 @@ class _AccountFormState extends State<AccountForm> {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
-          borderSide: const BorderSide(color: Color(0xFF820AD1), width: 2),
+          borderSide: const BorderSide(color: Color(0xFF00BFA5), width: 2),
         ),
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 14),
       ),
@@ -319,7 +319,7 @@ class _AccountFormState extends State<AccountForm> {
       maxLines: maxLines,
       decoration: InputDecoration(
         labelText: label,
-        prefixIcon: Icon(icon, color: const Color(0xFF820AD1), size: 20),
+        prefixIcon: Icon(icon, color: const Color(0xFF00BFA5), size: 20),
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
@@ -327,7 +327,7 @@ class _AccountFormState extends State<AccountForm> {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
-          borderSide: const BorderSide(color: Color(0xFF820AD1), width: 2),
+          borderSide: const BorderSide(color: Color(0xFF00BFA5), width: 2),
         ),
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 14),
       ),
@@ -345,10 +345,10 @@ class _AccountFormState extends State<AccountForm> {
       obscureText: obscure,
       decoration: InputDecoration(
         labelText: label,
-        prefixIcon: const Icon(Icons.lock_outline, color: Color(0xFF820AD1), size: 20),
+        prefixIcon: const Icon(Icons.lock_outline, color: Color(0xFF00BFA5), size: 20),
         suffixIcon: IconButton(
           icon: Icon(obscure ? Icons.visibility_off : Icons.visibility,
-              color: const Color(0xFF820AD1), size: 20),
+              color: Color(0xFF00BFA5), size: 20),
           onPressed: toggle,
         ),
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
@@ -358,7 +358,7 @@ class _AccountFormState extends State<AccountForm> {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
-          borderSide: const BorderSide(color: Color(0xFF820AD1), width: 2),
+          borderSide: const BorderSide(color: Color(0xFF00BFA5), width: 2),
         ),
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 14),
       ),

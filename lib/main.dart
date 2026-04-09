@@ -23,8 +23,8 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         fontFamily: 'Roboto',
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF820AD1),
-          primary: const Color(0xFF820AD1),
+          seedColor: Color(0xFF00BFA5),
+          primary: Color(0xFF00BFA5),
         ),
         useMaterial3: true,
       ),

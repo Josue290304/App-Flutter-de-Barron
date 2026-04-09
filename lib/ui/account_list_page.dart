@@ -85,7 +85,7 @@ class _AccountListPageState extends State<AccountListPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF820AD1),
+        backgroundColor: const Color(0xFF00BFA5),
         foregroundColor: Colors.white,
         title: Text(
           widget.readOnly ? 'Mis cuentas' : 'Gestionar cuentas',
@@ -102,14 +102,14 @@ class _AccountListPageState extends State<AccountListPage> {
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
             child: Row(
               children: [
-                const Icon(Icons.person, size: 16, color: Color(0xFF820AD1)),
+                const Icon(Icons.person, size: 16, color: Color(0xFF00BFA5)),
                 const SizedBox(width: 8),
                 Text(
                   _userName,
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w500,
-                    color: Color(0xFF820AD1),
+                    color: Color(0xFF00BFA5),
                   ),
                 ),
                 const Spacer(),
@@ -123,7 +123,7 @@ class _AccountListPageState extends State<AccountListPage> {
                     widget.readOnly ? '🔒 Solo lectura' : '✏️ Edición completa',
                     style: TextStyle(
                       fontSize: 11,
-                      color: widget.readOnly ? const Color(0xFF820AD1) : const Color(0xFF5E35B1),
+                      color: widget.readOnly ? const Color(0xFF00BFA5) : const Color(0xFF00BFA5),
                     ),
                   ),
                 ),
@@ -150,11 +150,11 @@ class _AccountListPageState extends State<AccountListPage> {
                         style: TextStyle(
                           fontSize: 13,
                           fontWeight: selected ? FontWeight.w600 : FontWeight.normal,
-                          color: selected ? Colors.white : const Color(0xFF820AD1),
+                          color: selected ? Colors.white : const Color(0xFF00BFA5),
                         ),
                       ),
                       selected: selected,
-                      selectedColor: const Color(0xFF820AD1),
+                      selectedColor: const Color(0xFF00BFA5),
                       backgroundColor: const Color(0xFFF3E5FF),
                       onSelected: (_) => setState(() => _selectedCategory = cat),
                     ),
@@ -183,7 +183,7 @@ class _AccountListPageState extends State<AccountListPage> {
 
                 if (snapshot.connectionState == ConnectionState.waiting) {
                   return const Center(
-                    child: CircularProgressIndicator(color: Color(0xFF820AD1)),
+                    child: CircularProgressIndicator(color: Color(0xFF00BFA5)),
                   );
                 }
 
@@ -211,10 +211,10 @@ class _AccountListPageState extends State<AccountListPage> {
                           const SizedBox(height: 8),
                           TextButton.icon(
                             onPressed: () => _openForm(),
-                            icon: const Icon(Icons.add, color: Color(0xFF820AD1)),
+                            icon: const Icon(Icons.add, color: Color(0xFF00BFA5)),
                             label: const Text(
                               'Agregar una cuenta',
-                              style: TextStyle(color: Color(0xFF820AD1)),
+                              style: TextStyle(color: Color(0xFF00BFA5)),
                             ),
                           ),
                         ],
@@ -246,7 +246,7 @@ class _AccountListPageState extends State<AccountListPage> {
       floatingActionButton: widget.readOnly
           ? null
           : FloatingActionButton(
-              backgroundColor: const Color(0xFF820AD1),
+              backgroundColor: const Color(0xFF00BFA5),
               foregroundColor: Colors.white,
               onPressed: () => _openForm(),
               child: const Icon(Icons.add),
@@ -317,14 +317,14 @@ class _AccountCardState extends State<_AccountCard> {
                   IconButton(
                     icon: Icon(
                       _expanded ? Icons.keyboard_arrow_up : Icons.keyboard_arrow_down,
-                      color: const Color(0xFF820AD1),
+                      color: const Color(0xFF00BFA5),
                     ),
                     onPressed: () => setState(() => _expanded = !_expanded),
                   ),
                 // Botones editar/eliminar - SOLO en modo gestión
                 if (!widget.readOnly) ...[
                   IconButton(
-                    icon: const Icon(Icons.edit_outlined, color: Color(0xFF820AD1)),
+                    icon: const Icon(Icons.edit_outlined, color: Color(0xFF00BFA5)),
                     onPressed: widget.onEdit,
                   ),
                   IconButton(
@@ -347,7 +347,7 @@ class _AccountCardState extends State<_AccountCard> {
                 ),
                 child: Text(
                   d['category'] ?? 'Sin categoría',
-                  style: const TextStyle(fontSize: 11, color: Color(0xFF820AD1)),
+                  style: const TextStyle(fontSize: 11, color: Color(0xFF00BFA5)),
                 ),
               ),
             ),
@@ -391,7 +391,7 @@ class _AccountCardState extends State<_AccountCard> {
               style: const TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
-                color: Color(0xFF820AD1),
+                color: Color(0xFF00BFA5),
               ),
             ),
           ),

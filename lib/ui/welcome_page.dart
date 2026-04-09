@@ -36,16 +36,16 @@ class _WelcomePageState extends State<WelcomePage> {
   }
 
   Future<void> _onStartPressed() async {
-    print("🔵 Botón Comenzar presionado");
+    print("Botón Comenzar presionado");
     setState(() => _isChecking = true);
 
     final hasUsers = await UserService.hasAnyUserRegistered();
-    print("🔵 hasUsers: $hasUsers");
+    print("hasUsers: $hasUsers");
     
     setState(() => _isChecking = false);
 
     if (hasUsers) {
-      print("🔵 Navegando a LoginPage");
+      print("Navegando a LoginPage");
       if (mounted) {
         Navigator.pushReplacement(
           context,
@@ -53,7 +53,7 @@ class _WelcomePageState extends State<WelcomePage> {
         );
       }
     } else {
-      print("🔵 Navegando a RegisterPage");
+      print("Navegando a RegisterPage");
       if (mounted) {
         Navigator.pushReplacement(
           context,
@@ -69,7 +69,7 @@ class _WelcomePageState extends State<WelcomePage> {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF820AD1), Color(0xFF4A0080)],
+            colors: [Color(0xFF00BFA5), Color(0xFF00BFA5)],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -136,7 +136,7 @@ class _WelcomePageState extends State<WelcomePage> {
                       onPressed: _isChecking ? null : _onStartPressed,
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.white,
-                        foregroundColor: const Color(0xFF820AD1),
+                        foregroundColor: const Color(0xFF00BFA5),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(16),
                         ),
@@ -148,7 +148,7 @@ class _WelcomePageState extends State<WelcomePage> {
                               height: 20,
                               child: CircularProgressIndicator(
                                 strokeWidth: 2,
-                                color: Color(0xFF820AD1),
+                                color: Color(0xFF00BFA5),
                               ),
                             )
                           : const Text(
